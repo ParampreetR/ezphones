@@ -261,4 +261,14 @@ Tap **Read battery**. Grant Nearby devices if prompted and tap again. Tap a seco
 
 Prove the riskiest dependency with a read-only spike. A dashboard with switches can hide whether a failure came from permission, socket setup, framing, or parsing. The small probe makes each of those observable. Keep bytes and wire rules in Dart, let Kotlin own socket mechanics, and close the socket on every exit. Keep this temporary screen separate from the eventual session so the production UI starts with one well-defined connection owner.
 
+### Running the probe after the dashboard lands
+
+The dashboard uses a simulated headset. To test the real Android probe, run
+`flutter run -d PHONE_ID -t lib/battery_probe_main.dart`. The same entry point
+can run in desktop Chrome with `flutter run -d chrome -t lib/battery_probe_main.dart`.
+
+### Probe channel
+
+The temporary `ezphones/probe` MethodChannel exposes `open`, `write`, `read`, and `close`. It also handles `openBluetoothSettings` for the device picker. Only `write` takes an argument (a Dart `Uint8List`, received as a Kotlin `ByteArray`). Only `read` returns bytes. The other methods return null on success. Platform errors carry a code and user-facing message with null details. `permission` covers Nearby devices access, `probe` covers connection preconditions, `invalid_bytes` covers a malformed write argument, and `open`, `connect`, `write`, and `read` identify native failure stages.
+
 **Done when** a physical Android phone receives a valid battery reply twice on separate connections. If hardware is unavailable, leave this task open and continue Task 03.

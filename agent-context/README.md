@@ -9,7 +9,11 @@
 
 ## State at handoff
 
-- Flutter scaffold exists with Android, Linux and web runners. `lib/main.dart` renders Hello World. No Dart codec, native Bluetooth adapter, app UI or Flutter tests have been implemented.
+- Tasks 00 and 01 are complete. On Windows, Flutter 3.50.1 with Dart 3.14.0 restored dependencies and ran the starter on the `chrome` target. Hot reload updated the rendered label to `ezphones`. The battery codec fixture tests and static analysis passed. Flutter doctor did not locate an Android SDK.
+- Task 02 has a standalone battery probe at `lib/battery_probe_main.dart` and a Kotlin RFCOMM bridge. The Android SDK is missing and Flutter detected no Android phone, so an APK build and two physical reads are pending.
+- The probe screen and battery exchange accept a `BatteryProbeTransport` that moves raw bytes. The app entry point supplies the Android or Web Serial implementation when available. Desktop Chrome can select a paired Bluetooth serial device on localhost or HTTPS. Native desktop adapters are pending.
+- Task 03 is complete. The Air 5 profile owns the known requests and reply decoders. Exact-byte fixtures and frame-stream tests passed. Unsupported fragments are skipped by the decoder and logged by the session.
+- Tasks 04 and 05 are complete against the simulated headset. The default entry point opens the dashboard with Cubit, session, device picker, Find and diagnostics. All 32 Flutter tests passed, including the 320 dp dark layout with doubled text. Real-earbud dashboard controls and Android TalkBack are unverified.
 - The local JS reference fixtures run with Node's built-in test runner. No physical Air 5 test was performed for this handoff.
 - Android is the first live target because the analyzed Air 5 path is RFCOMM/SPP. A web or Linux fake preview is optional. Live iOS is open pending evidence for a supported path to this specific service.
 - MVP matches the web reference for battery, noise modes, game mode, wind noise control, dynamic bass, Find and local diagnostics. The APK's wider feature list is future research.
