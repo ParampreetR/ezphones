@@ -1,0 +1,377 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 1800 1950" width="1800" height="1950" role="img" aria-labelledby="title desc">
+<title id="title">ezphones Android design board</title>
+<desc id="desc">Eight editable phone screens for connecting and controlling realme Buds Air 5.</desc>
+<style>text{font-family:Roboto,"DejaVu Sans",sans-serif}.reading{font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1800" height="1950" rx="0" fill="#E4EBE3"/>
+<text x="42" y="65" fill="#172820" font-size="48" font-weight="700" text-anchor="start" >ezphones</text>
+<text x="42" y="102" fill="#495F53" font-size="20" font-weight="500" text-anchor="start" >realme Buds Air 5  /  Android</text>
+<text x="1758" y="100" fill="#495F53" font-size="16" font-weight="500" text-anchor="end" >390 × 844 dp</text>
+<g id="disconnected" inkscape:groupmode="layer" inkscape:label="Disconnected" transform="translate(42 162)">
+<text x="0" y="-16" fill="#263B31" font-size="17" font-weight="700" text-anchor="start" >Disconnected</text>
+<rect x="0" y="0" width="390" height="844" rx="26" fill="#F4F6F2" stroke="#A5B6AB"/>
+<text x="25" y="23" fill="#172820" font-size="12" font-weight="600" text-anchor="start" >9:41</text>
+<path d="M327 21l7 -7v7z M341 16h10l-5 5z M358 14h10v8h-10z" fill="none" stroke="#172820" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="137" y="828" width="116" height="4" rx="2" fill="#172820"/>
+<text x="20" y="62" fill="#172820" font-size="24" font-weight="700" text-anchor="start" >ezphones</text>
+<text x="370" y="60" fill="#174C37" font-size="14" font-weight="600" text-anchor="end" >Diagnostics</text>
+<rect x="20" y="91" width="350" height="251" rx="24" fill="#142D24"/>
+<circle cx="41" cy="117" r="4" fill="#B5CFC0"/>
+<text x="53" y="122" fill="#B5CFC0" font-size="14" font-weight="600" text-anchor="start" >Not connected</text>
+<text x="39" y="162" fill="#F2FFF7" font-size="28" font-weight="700" text-anchor="start" >realme Buds Air 5</text>
+<path d="M39 182H351" fill="none" stroke="#4E685C" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="39" y="207" fill="#B5CFC0" font-size="13" font-weight="400" text-anchor="start" >Left bud</text>
+<text x="39" y="239" fill="#F2FFF7" font-size="25" font-weight="700" text-anchor="start" class="reading">—</text>
+<rect x="39" y="253" width="88" height="4" rx="2" fill="#547063"/>
+<text x="145" y="207" fill="#B5CFC0" font-size="13" font-weight="400" text-anchor="start" >Right bud</text>
+<text x="145" y="239" fill="#F2FFF7" font-size="25" font-weight="700" text-anchor="start" class="reading">—</text>
+<rect x="145" y="253" width="88" height="4" rx="2" fill="#547063"/>
+<text x="251" y="207" fill="#B5CFC0" font-size="13" font-weight="400" text-anchor="start" >Case</text>
+<text x="251" y="239" fill="#F2FFF7" font-size="25" font-weight="700" text-anchor="start" class="reading">—</text>
+<rect x="251" y="253" width="88" height="4" rx="2" fill="#547063"/>
+<rect x="39" y="278" width="312" height="48" rx="24" fill="#A9E9C0"/>
+<text x="195.0" y="308" fill="#102D21" font-size="14" font-weight="600" text-anchor="middle" >Connect</text>
+<text x="20" y="382" fill="#172820" font-size="20" font-weight="700" text-anchor="start" >Listening mode</text>
+<rect x="20" y="396" width="350" height="52" rx="26" fill="#FFFFFF" stroke="#AFBFB5"/>
+<text x="92.5" y="427" fill="#495F53" font-size="13" font-weight="500" text-anchor="middle" >Noise cancelling</text>
+<text x="231.5" y="427" fill="#495F53" font-size="13" font-weight="500" text-anchor="middle" >Transparency</text>
+<text x="334.0" y="427" fill="#495F53" font-size="13" font-weight="500" text-anchor="middle" >Off</text>
+<path d="M298 407L298 437" fill="none" stroke="#AFBFB5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="20" y="473" fill="#495F53" font-size="14" font-weight="500" text-anchor="start" >Connect to change listening mode</text>
+<text x="20" y="514" fill="#172820" font-size="20" font-weight="700" text-anchor="start" >Sound controls</text>
+<rect x="20" y="531" width="350" height="162" rx="18" fill="#FFFFFF"/>
+<text x="36" y="564" fill="#495F53" font-size="16" font-weight="500" text-anchor="start" >Game mode</text>
+<text x="352" y="565" fill="#495F53" font-size="16" font-weight="600" text-anchor="end" >—</text>
+<text x="36" y="618" fill="#495F53" font-size="16" font-weight="500" text-anchor="start" >Wind noise control</text>
+<path d="M36 585H353" fill="none" stroke="#DCE5DD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="352" y="619" fill="#495F53" font-size="16" font-weight="600" text-anchor="end" >—</text>
+<text x="36" y="672" fill="#495F53" font-size="16" font-weight="500" text-anchor="start" >Dynamic bass</text>
+<path d="M36 639H353" fill="none" stroke="#DCE5DD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="352" y="673" fill="#495F53" font-size="16" font-weight="600" text-anchor="end" >—</text>
+<rect x="20" y="714" width="350" height="66" rx="18" fill="#FFFFFF"/>
+<path d="M36 740h4l6 -5v18l-6 -5h-4z M51 739q5 5 0 10 M55 736q8 8 0 16" fill="none" stroke="#495F53" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="69" y="753" fill="#495F53" font-size="16" font-weight="600" text-anchor="start" >Find earbuds</text>
+</g>
+<g id="choose-a-device" inkscape:groupmode="layer" inkscape:label="Choose a device" transform="translate(484 162)">
+<text x="0" y="-16" fill="#263B31" font-size="17" font-weight="700" text-anchor="start" >Choose a device</text>
+<rect x="0" y="0" width="390" height="844" rx="26" fill="#F4F6F2" stroke="#A5B6AB"/>
+<text x="25" y="23" fill="#172820" font-size="12" font-weight="600" text-anchor="start" >9:41</text>
+<path d="M327 21l7 -7v7z M341 16h10l-5 5z M358 14h10v8h-10z" fill="none" stroke="#172820" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="137" y="828" width="116" height="4" rx="2" fill="#172820"/>
+<path d="M38 53H23m0 0 7 -7m-7 7 7 7" fill="none" stroke="#172820" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="54" y="62" fill="#172820" font-size="24" font-weight="700" text-anchor="start" >Choose a device</text>
+<text x="20" y="114" fill="#172820" font-size="20" font-weight="700" text-anchor="start" >Paired devices</text>
+<text x="20" y="143" fill="#495F53" font-size="15" font-weight="400" text-anchor="start" >Select your earbuds to connect.</text>
+<rect x="20" y="166" width="350" height="86" rx="20" fill="#D6EFDE"/>
+<path d="M51 185v35l12 -10 -22 -17m10 -8 12 10 -22 17" fill="none" stroke="#174C37" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="80" y="200" fill="#172820" font-size="18" font-weight="700" text-anchor="start" >realme Buds Air 5</text>
+<text x="80" y="224" fill="#495F53" font-size="14" font-weight="400" text-anchor="start" >Paired in Android</text>
+<path d="M337 202l6 6 -6 6" fill="none" stroke="#174C37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20 278H370" fill="none" stroke="#DCE5DD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="20" y="314" fill="#172820" font-size="16" font-weight="700" text-anchor="start" >Looking for your earbuds?</text>
+<text x="20" y="342" fill="#495F53" font-size="15" font-weight="400" text-anchor="start" >Pair them in Bluetooth settings first.</text>
+<rect x="20" y="362" width="200" height="48" rx="24" fill="#FFFFFF" stroke="#AFBFB5"/>
+<text x="120.0" y="392" fill="#174C37" font-size="14" font-weight="600" text-anchor="middle" >Open Bluetooth settings</text>
+</g>
+<g id="syncing" inkscape:groupmode="layer" inkscape:label="Syncing" transform="translate(926 162)">
+<text x="0" y="-16" fill="#263B31" font-size="17" font-weight="700" text-anchor="start" >Syncing</text>
+<rect x="0" y="0" width="390" height="844" rx="26" fill="#F4F6F2" stroke="#A5B6AB"/>
+<text x="25" y="23" fill="#172820" font-size="12" font-weight="600" text-anchor="start" >9:41</text>
+<path d="M327 21l7 -7v7z M341 16h10l-5 5z M358 14h10v8h-10z" fill="none" stroke="#172820" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="137" y="828" width="116" height="4" rx="2" fill="#172820"/>
+<text x="20" y="62" fill="#172820" font-size="24" font-weight="700" text-anchor="start" >ezphones</text>
+<text x="370" y="60" fill="#174C37" font-size="14" font-weight="600" text-anchor="end" >Diagnostics</text>
+<rect x="20" y="91" width="350" height="251" rx="24" fill="#142D24"/>
+<circle cx="41" cy="117" r="4" fill="#B5CFC0"/>
+<text x="53" y="122" fill="#B5CFC0" font-size="14" font-weight="600" text-anchor="start" >Reading settings…</text>
+<text x="39" y="162" fill="#F2FFF7" font-size="28" font-weight="700" text-anchor="start" >realme Buds Air 5</text>
+<path d="M39 182H351" fill="none" stroke="#4E685C" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="39" y="207" fill="#B5CFC0" font-size="13" font-weight="400" text-anchor="start" >Left bud</text>
+<text x="39" y="239" fill="#F2FFF7" font-size="25" font-weight="700" text-anchor="start" class="reading">—</text>
+<rect x="39" y="253" width="88" height="4" rx="2" fill="#547063"/>
+<text x="145" y="207" fill="#B5CFC0" font-size="13" font-weight="400" text-anchor="start" >Right bud</text>
+<text x="145" y="239" fill="#F2FFF7" font-size="25" font-weight="700" text-anchor="start" class="reading">—</text>
+<rect x="145" y="253" width="88" height="4" rx="2" fill="#547063"/>
+<text x="251" y="207" fill="#B5CFC0" font-size="13" font-weight="400" text-anchor="start" >Case</text>
+<text x="251" y="239" fill="#F2FFF7" font-size="25" font-weight="700" text-anchor="start" class="reading">—</text>
+<rect x="251" y="253" width="88" height="4" rx="2" fill="#547063"/>
+<text x="39" y="318" fill="#B5CFC0" font-size="13" font-weight="400" text-anchor="start" >Waiting for the earbuds to report settings</text>
+<text x="20" y="382" fill="#172820" font-size="20" font-weight="700" text-anchor="start" >Listening mode</text>
+<rect x="20" y="396" width="350" height="52" rx="26" fill="#FFFFFF" stroke="#AFBFB5"/>
+<text x="92.5" y="427" fill="#495F53" font-size="13" font-weight="500" text-anchor="middle" >Noise cancelling</text>
+<text x="231.5" y="427" fill="#495F53" font-size="13" font-weight="500" text-anchor="middle" >Transparency</text>
+<text x="334.0" y="427" fill="#495F53" font-size="13" font-weight="500" text-anchor="middle" >Off</text>
+<path d="M298 407L298 437" fill="none" stroke="#AFBFB5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="20" y="473" fill="#495F53" font-size="14" font-weight="500" text-anchor="start" >Waiting for current mode</text>
+<text x="20" y="514" fill="#172820" font-size="20" font-weight="700" text-anchor="start" >Sound controls</text>
+<rect x="20" y="531" width="350" height="162" rx="18" fill="#FFFFFF"/>
+<text x="36" y="564" fill="#495F53" font-size="16" font-weight="500" text-anchor="start" >Game mode</text>
+<text x="352" y="565" fill="#495F53" font-size="16" font-weight="600" text-anchor="end" >—</text>
+<text x="36" y="618" fill="#495F53" font-size="16" font-weight="500" text-anchor="start" >Wind noise control</text>
+<path d="M36 585H353" fill="none" stroke="#DCE5DD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="352" y="619" fill="#495F53" font-size="16" font-weight="600" text-anchor="end" >—</text>
+<text x="36" y="672" fill="#495F53" font-size="16" font-weight="500" text-anchor="start" >Dynamic bass</text>
+<path d="M36 639H353" fill="none" stroke="#DCE5DD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="352" y="673" fill="#495F53" font-size="16" font-weight="600" text-anchor="end" >—</text>
+<rect x="20" y="714" width="350" height="66" rx="18" fill="#FFFFFF"/>
+<path d="M36 740h4l6 -5v18l-6 -5h-4z M51 739q5 5 0 10 M55 736q8 8 0 16" fill="none" stroke="#495F53" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="69" y="753" fill="#495F53" font-size="16" font-weight="600" text-anchor="start" >Find earbuds</text>
+</g>
+<g id="ready" inkscape:groupmode="layer" inkscape:label="Ready" transform="translate(1368 162)">
+<text x="0" y="-16" fill="#263B31" font-size="17" font-weight="700" text-anchor="start" >Ready</text>
+<rect x="0" y="0" width="390" height="844" rx="26" fill="#F4F6F2" stroke="#A5B6AB"/>
+<text x="25" y="23" fill="#172820" font-size="12" font-weight="600" text-anchor="start" >9:41</text>
+<path d="M327 21l7 -7v7z M341 16h10l-5 5z M358 14h10v8h-10z" fill="none" stroke="#172820" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="137" y="828" width="116" height="4" rx="2" fill="#172820"/>
+<text x="20" y="62" fill="#172820" font-size="24" font-weight="700" text-anchor="start" >ezphones</text>
+<text x="370" y="60" fill="#174C37" font-size="14" font-weight="600" text-anchor="end" >Diagnostics</text>
+<rect x="20" y="91" width="350" height="251" rx="24" fill="#142D24"/>
+<circle cx="41" cy="117" r="4" fill="#A9E9C0"/>
+<text x="53" y="122" fill="#B5CFC0" font-size="14" font-weight="600" text-anchor="start" >Connected</text>
+<text x="351" y="122" fill="#A9E9C0" font-size="14" font-weight="600" text-anchor="end" >Disconnect</text>
+<text x="39" y="162" fill="#F2FFF7" font-size="28" font-weight="700" text-anchor="start" >realme Buds Air 5</text>
+<path d="M39 182H351" fill="none" stroke="#4E685C" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="39" y="207" fill="#B5CFC0" font-size="13" font-weight="400" text-anchor="start" >Left bud</text>
+<text x="39" y="239" fill="#F2FFF7" font-size="25" font-weight="700" text-anchor="start" class="reading">82%</text>
+<rect x="39" y="253" width="88" height="4" rx="2" fill="#547063"/>
+<rect x="39" y="253" width="72.16" height="4" rx="2" fill="#A9E9C0"/>
+<text x="145" y="207" fill="#B5CFC0" font-size="13" font-weight="400" text-anchor="start" >Right bud</text>
+<text x="145" y="239" fill="#F2FFF7" font-size="25" font-weight="700" text-anchor="start" class="reading">76%</text>
+<rect x="145" y="253" width="88" height="4" rx="2" fill="#547063"/>
+<rect x="145" y="253" width="66.88" height="4" rx="2" fill="#A9E9C0"/>
+<text x="251" y="207" fill="#B5CFC0" font-size="13" font-weight="400" text-anchor="start" >Case</text>
+<text x="251" y="239" fill="#F2FFF7" font-size="25" font-weight="700" text-anchor="start" class="reading">91%</text>
+<rect x="251" y="253" width="88" height="4" rx="2" fill="#547063"/>
+<rect x="251" y="253" width="80.08" height="4" rx="2" fill="#A9E9C0"/>
+<text x="145" y="278" fill="#A9E9C0" font-size="12" font-weight="600" text-anchor="start" >Charging</text>
+<text x="39" y="318" fill="#A9E9C0" font-size="14" font-weight="600" text-anchor="start" >Refresh battery</text>
+<path d="M331 314a8 8 0 1 1 2 -7m0 0v-5m0 5h-5" fill="none" stroke="#A9E9C0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="20" y="382" fill="#172820" font-size="20" font-weight="700" text-anchor="start" >Listening mode</text>
+<rect x="20" y="396" width="350" height="52" rx="26" fill="#FFFFFF" stroke="#AFBFB5"/>
+<rect x="21" y="397" width="144" height="50" rx="25" fill="#D6EFDE"/>
+<path d="M31 422l4 4 7 -8" fill="none" stroke="#174C37" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="48" y="427" fill="#172820" font-size="12.5" font-weight="600" text-anchor="start" >Noise cancelling</text>
+<text x="231.5" y="427" fill="#172820" font-size="13" font-weight="500" text-anchor="middle" >Transparency</text>
+<text x="334.0" y="427" fill="#172820" font-size="13" font-weight="500" text-anchor="middle" >Off</text>
+<path d="M298 407L298 437" fill="none" stroke="#AFBFB5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="20" y="514" fill="#172820" font-size="20" font-weight="700" text-anchor="start" >Sound controls</text>
+<rect x="20" y="531" width="350" height="162" rx="18" fill="#FFFFFF"/>
+<text x="36" y="564" fill="#172820" font-size="16" font-weight="500" text-anchor="start" >Game mode</text>
+<rect x="306" y="544" width="48" height="28" rx="14" fill="#174C37"/>
+<circle cx="340" cy="558" r="9" fill="#FFFFFF"/>
+<text x="36" y="618" fill="#172820" font-size="16" font-weight="500" text-anchor="start" >Wind noise control</text>
+<path d="M36 585H353" fill="none" stroke="#DCE5DD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="306" y="598" width="48" height="28" rx="14" fill="#D6EFDE" stroke="#AFBFB5"/>
+<circle cx="320" cy="612" r="7" fill="#495F53"/>
+<text x="36" y="672" fill="#172820" font-size="16" font-weight="500" text-anchor="start" >Dynamic bass</text>
+<path d="M36 639H353" fill="none" stroke="#DCE5DD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="306" y="652" width="48" height="28" rx="14" fill="#174C37"/>
+<circle cx="340" cy="666" r="9" fill="#FFFFFF"/>
+<rect x="20" y="714" width="350" height="66" rx="18" fill="#FFFFFF"/>
+<path d="M36 740h4l6 -5v18l-6 -5h-4z M51 739q5 5 0 10 M55 736q8 8 0 16" fill="none" stroke="#174C37" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="69" y="753" fill="#172820" font-size="16" font-weight="600" text-anchor="start" >Find earbuds</text>
+<path d="M342 742l5 5 -5 5" fill="none" stroke="#174C37" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="pending-change" inkscape:groupmode="layer" inkscape:label="Pending change" transform="translate(42 1060)">
+<text x="0" y="-16" fill="#263B31" font-size="17" font-weight="700" text-anchor="start" >Pending change</text>
+<rect x="0" y="0" width="390" height="844" rx="26" fill="#F4F6F2" stroke="#A5B6AB"/>
+<text x="25" y="23" fill="#172820" font-size="12" font-weight="600" text-anchor="start" >9:41</text>
+<path d="M327 21l7 -7v7z M341 16h10l-5 5z M358 14h10v8h-10z" fill="none" stroke="#172820" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="137" y="828" width="116" height="4" rx="2" fill="#172820"/>
+<text x="20" y="62" fill="#172820" font-size="24" font-weight="700" text-anchor="start" >ezphones</text>
+<text x="370" y="60" fill="#174C37" font-size="14" font-weight="600" text-anchor="end" >Diagnostics</text>
+<rect x="20" y="91" width="350" height="251" rx="24" fill="#142D24"/>
+<circle cx="41" cy="117" r="4" fill="#A9E9C0"/>
+<text x="53" y="122" fill="#B5CFC0" font-size="14" font-weight="600" text-anchor="start" >Connected</text>
+<text x="351" y="122" fill="#A9E9C0" font-size="14" font-weight="600" text-anchor="end" >Disconnect</text>
+<text x="39" y="162" fill="#F2FFF7" font-size="28" font-weight="700" text-anchor="start" >realme Buds Air 5</text>
+<path d="M39 182H351" fill="none" stroke="#4E685C" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="39" y="207" fill="#B5CFC0" font-size="13" font-weight="400" text-anchor="start" >Left bud</text>
+<text x="39" y="239" fill="#F2FFF7" font-size="25" font-weight="700" text-anchor="start" class="reading">82%</text>
+<rect x="39" y="253" width="88" height="4" rx="2" fill="#547063"/>
+<rect x="39" y="253" width="72.16" height="4" rx="2" fill="#A9E9C0"/>
+<text x="145" y="207" fill="#B5CFC0" font-size="13" font-weight="400" text-anchor="start" >Right bud</text>
+<text x="145" y="239" fill="#F2FFF7" font-size="25" font-weight="700" text-anchor="start" class="reading">76%</text>
+<rect x="145" y="253" width="88" height="4" rx="2" fill="#547063"/>
+<rect x="145" y="253" width="66.88" height="4" rx="2" fill="#A9E9C0"/>
+<text x="251" y="207" fill="#B5CFC0" font-size="13" font-weight="400" text-anchor="start" >Case</text>
+<text x="251" y="239" fill="#F2FFF7" font-size="25" font-weight="700" text-anchor="start" class="reading">91%</text>
+<rect x="251" y="253" width="88" height="4" rx="2" fill="#547063"/>
+<rect x="251" y="253" width="80.08" height="4" rx="2" fill="#A9E9C0"/>
+<text x="145" y="278" fill="#A9E9C0" font-size="12" font-weight="600" text-anchor="start" >Charging</text>
+<text x="39" y="318" fill="#A9E9C0" font-size="14" font-weight="600" text-anchor="start" >Refresh battery</text>
+<path d="M331 314a8 8 0 1 1 2 -7m0 0v-5m0 5h-5" fill="none" stroke="#A9E9C0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="20" y="382" fill="#172820" font-size="20" font-weight="700" text-anchor="start" >Listening mode</text>
+<rect x="20" y="396" width="350" height="52" rx="26" fill="#FFFFFF" stroke="#AFBFB5"/>
+<rect x="21" y="397" width="144" height="50" rx="25" fill="#D6EFDE"/>
+<path d="M31 422l4 4 7 -8" fill="none" stroke="#174C37" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="48" y="427" fill="#172820" font-size="12.5" font-weight="600" text-anchor="start" >Noise cancelling</text>
+<text x="231.5" y="427" fill="#172820" font-size="13" font-weight="500" text-anchor="middle" >Transparency</text>
+<text x="334.0" y="427" fill="#172820" font-size="13" font-weight="500" text-anchor="middle" >Off</text>
+<path d="M298 407L298 437" fill="none" stroke="#AFBFB5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="20" y="473" fill="#174C37" font-size="14" font-weight="500" text-anchor="start" >Applying Transparency…</text>
+<text x="20" y="514" fill="#172820" font-size="20" font-weight="700" text-anchor="start" >Sound controls</text>
+<rect x="20" y="531" width="350" height="162" rx="18" fill="#FFFFFF"/>
+<text x="36" y="564" fill="#172820" font-size="16" font-weight="500" text-anchor="start" >Game mode</text>
+<rect x="306" y="544" width="48" height="28" rx="14" fill="#174C37"/>
+<circle cx="340" cy="558" r="9" fill="#FFFFFF"/>
+<text x="36" y="618" fill="#172820" font-size="16" font-weight="500" text-anchor="start" >Wind noise control</text>
+<path d="M36 585H353" fill="none" stroke="#DCE5DD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="306" y="598" width="48" height="28" rx="14" fill="#D6EFDE" stroke="#AFBFB5"/>
+<circle cx="320" cy="612" r="7" fill="#495F53"/>
+<text x="36" y="672" fill="#172820" font-size="16" font-weight="500" text-anchor="start" >Dynamic bass</text>
+<path d="M36 639H353" fill="none" stroke="#DCE5DD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="306" y="652" width="48" height="28" rx="14" fill="#174C37"/>
+<circle cx="340" cy="666" r="9" fill="#FFFFFF"/>
+<rect x="20" y="714" width="350" height="66" rx="18" fill="#FFFFFF"/>
+<path d="M36 740h4l6 -5v18l-6 -5h-4z M51 739q5 5 0 10 M55 736q8 8 0 16" fill="none" stroke="#174C37" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="69" y="753" fill="#172820" font-size="16" font-weight="600" text-anchor="start" >Find earbuds</text>
+<path d="M342 742l5 5 -5 5" fill="none" stroke="#174C37" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="find-confirmation" inkscape:groupmode="layer" inkscape:label="Find confirmation" transform="translate(484 1060)">
+<text x="0" y="-16" fill="#263B31" font-size="17" font-weight="700" text-anchor="start" >Find confirmation</text>
+<rect x="0" y="0" width="390" height="844" rx="26" fill="#F4F6F2" stroke="#A5B6AB"/>
+<text x="25" y="23" fill="#172820" font-size="12" font-weight="600" text-anchor="start" >9:41</text>
+<path d="M327 21l7 -7v7z M341 16h10l-5 5z M358 14h10v8h-10z" fill="none" stroke="#172820" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="137" y="828" width="116" height="4" rx="2" fill="#172820"/>
+<text x="20" y="62" fill="#172820" font-size="24" font-weight="700" text-anchor="start" >ezphones</text>
+<text x="370" y="60" fill="#174C37" font-size="14" font-weight="600" text-anchor="end" >Diagnostics</text>
+<rect x="20" y="91" width="350" height="251" rx="24" fill="#142D24"/>
+<circle cx="41" cy="117" r="4" fill="#A9E9C0"/>
+<text x="53" y="122" fill="#B5CFC0" font-size="14" font-weight="600" text-anchor="start" >Connected</text>
+<text x="351" y="122" fill="#A9E9C0" font-size="14" font-weight="600" text-anchor="end" >Disconnect</text>
+<text x="39" y="162" fill="#F2FFF7" font-size="28" font-weight="700" text-anchor="start" >realme Buds Air 5</text>
+<path d="M39 182H351" fill="none" stroke="#4E685C" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="39" y="207" fill="#B5CFC0" font-size="13" font-weight="400" text-anchor="start" >Left bud</text>
+<text x="39" y="239" fill="#F2FFF7" font-size="25" font-weight="700" text-anchor="start" class="reading">82%</text>
+<rect x="39" y="253" width="88" height="4" rx="2" fill="#547063"/>
+<rect x="39" y="253" width="72.16" height="4" rx="2" fill="#A9E9C0"/>
+<text x="145" y="207" fill="#B5CFC0" font-size="13" font-weight="400" text-anchor="start" >Right bud</text>
+<text x="145" y="239" fill="#F2FFF7" font-size="25" font-weight="700" text-anchor="start" class="reading">76%</text>
+<rect x="145" y="253" width="88" height="4" rx="2" fill="#547063"/>
+<rect x="145" y="253" width="66.88" height="4" rx="2" fill="#A9E9C0"/>
+<text x="251" y="207" fill="#B5CFC0" font-size="13" font-weight="400" text-anchor="start" >Case</text>
+<text x="251" y="239" fill="#F2FFF7" font-size="25" font-weight="700" text-anchor="start" class="reading">91%</text>
+<rect x="251" y="253" width="88" height="4" rx="2" fill="#547063"/>
+<rect x="251" y="253" width="80.08" height="4" rx="2" fill="#A9E9C0"/>
+<text x="145" y="278" fill="#A9E9C0" font-size="12" font-weight="600" text-anchor="start" >Charging</text>
+<text x="39" y="318" fill="#A9E9C0" font-size="14" font-weight="600" text-anchor="start" >Refresh battery</text>
+<path d="M331 314a8 8 0 1 1 2 -7m0 0v-5m0 5h-5" fill="none" stroke="#A9E9C0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="20" y="382" fill="#172820" font-size="20" font-weight="700" text-anchor="start" >Listening mode</text>
+<rect x="20" y="396" width="350" height="52" rx="26" fill="#FFFFFF" stroke="#AFBFB5"/>
+<rect x="21" y="397" width="144" height="50" rx="25" fill="#D6EFDE"/>
+<path d="M31 422l4 4 7 -8" fill="none" stroke="#174C37" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="48" y="427" fill="#172820" font-size="12.5" font-weight="600" text-anchor="start" >Noise cancelling</text>
+<text x="231.5" y="427" fill="#172820" font-size="13" font-weight="500" text-anchor="middle" >Transparency</text>
+<text x="334.0" y="427" fill="#172820" font-size="13" font-weight="500" text-anchor="middle" >Off</text>
+<path d="M298 407L298 437" fill="none" stroke="#AFBFB5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="20" y="514" fill="#172820" font-size="20" font-weight="700" text-anchor="start" >Sound controls</text>
+<rect x="20" y="531" width="350" height="162" rx="18" fill="#FFFFFF"/>
+<text x="36" y="564" fill="#172820" font-size="16" font-weight="500" text-anchor="start" >Game mode</text>
+<rect x="306" y="544" width="48" height="28" rx="14" fill="#174C37"/>
+<circle cx="340" cy="558" r="9" fill="#FFFFFF"/>
+<text x="36" y="618" fill="#172820" font-size="16" font-weight="500" text-anchor="start" >Wind noise control</text>
+<path d="M36 585H353" fill="none" stroke="#DCE5DD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="306" y="598" width="48" height="28" rx="14" fill="#D6EFDE" stroke="#AFBFB5"/>
+<circle cx="320" cy="612" r="7" fill="#495F53"/>
+<text x="36" y="672" fill="#172820" font-size="16" font-weight="500" text-anchor="start" >Dynamic bass</text>
+<path d="M36 639H353" fill="none" stroke="#DCE5DD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="306" y="652" width="48" height="28" rx="14" fill="#174C37"/>
+<circle cx="340" cy="666" r="9" fill="#FFFFFF"/>
+<rect x="20" y="714" width="350" height="66" rx="18" fill="#FFFFFF"/>
+<path d="M36 740h4l6 -5v18l-6 -5h-4z M51 739q5 5 0 10 M55 736q8 8 0 16" fill="none" stroke="#174C37" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="69" y="753" fill="#172820" font-size="16" font-weight="600" text-anchor="start" >Find earbuds</text>
+<path d="M342 742l5 5 -5 5" fill="none" stroke="#174C37" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1" y="32" width="388" height="781" rx="20" fill="#142D24" opacity=".54"/>
+<rect x="20" y="510" width="350" height="270" rx="25" fill="#FFFFFF"/>
+<text x="44" y="560" fill="#172820" font-size="25" font-weight="700" text-anchor="start" >Play a sound?</text>
+<text x="44" y="603" fill="#495F53" font-size="15" font-weight="400" text-anchor="start" >Your earbuds may play a loud sound.</text>
+<text x="44" y="630" fill="#495F53" font-size="15" font-weight="400" text-anchor="start" >Take them out of your ears first.</text>
+<rect x="44" y="676" width="104" height="48" rx="24" fill="#FFFFFF" stroke="#AFBFB5"/>
+<text x="96.0" y="706" fill="#174C37" font-size="14" font-weight="600" text-anchor="middle" >Cancel</text>
+<rect x="159" y="676" width="188" height="48" rx="24" fill="#174C37"/>
+<text x="253.0" y="706" fill="#FFFFFF" font-size="14" font-weight="600" text-anchor="middle" >Start sound</text>
+</g>
+<g id="diagnostics" inkscape:groupmode="layer" inkscape:label="Diagnostics" transform="translate(926 1060)">
+<text x="0" y="-16" fill="#263B31" font-size="17" font-weight="700" text-anchor="start" >Diagnostics</text>
+<rect x="0" y="0" width="390" height="844" rx="26" fill="#F4F6F2" stroke="#A5B6AB"/>
+<text x="25" y="23" fill="#172820" font-size="12" font-weight="600" text-anchor="start" >9:41</text>
+<path d="M327 21l7 -7v7z M341 16h10l-5 5z M358 14h10v8h-10z" fill="none" stroke="#172820" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="137" y="828" width="116" height="4" rx="2" fill="#172820"/>
+<path d="M38 53H23m0 0 7 -7m-7 7 7 7" fill="none" stroke="#172820" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="54" y="62" fill="#172820" font-size="24" font-weight="700" text-anchor="start" >Diagnostics</text>
+<rect x="20" y="90" width="350" height="77" rx="18" fill="#FFFFFF"/>
+<text x="36" y="121" fill="#172820" font-size="16" font-weight="600" text-anchor="start" >Show raw frames</text>
+<text x="36" y="145" fill="#495F53" font-size="13" font-weight="400" text-anchor="start" >Include packet bytes in the log</text>
+<rect x="306" y="114" width="48" height="28" rx="14" fill="#D6EFDE" stroke="#AFBFB5"/>
+<circle cx="320" cy="128" r="7" fill="#495F53"/>
+<text x="20" y="212" fill="#172820" font-size="20" font-weight="700" text-anchor="start" >Recent activity</text>
+<text x="365" y="212" fill="#174C37" font-size="14" font-weight="600" text-anchor="end" >Clear</text>
+<rect x="20" y="231" width="350" height="216" rx="18" fill="#FFFFFF"/>
+<text x="36" y="261" fill="#172820" font-size="15" font-weight="700" text-anchor="start" >Battery updated</text>
+<text x="36" y="283" fill="#495F53" font-size="13" font-weight="400" text-anchor="start" >Left 82% · Right 76% · Case 91%</text>
+<text x="352" y="260" fill="#495F53" font-size="12" font-weight="400" text-anchor="end" >09:41:05</text>
+<path d="M36 303H354" fill="none" stroke="#DCE5DD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="36" y="333" fill="#172820" font-size="15" font-weight="700" text-anchor="start" >Settings received</text>
+<text x="36" y="355" fill="#495F53" font-size="13" font-weight="400" text-anchor="start" >Listening mode and feature switches</text>
+<text x="352" y="332" fill="#495F53" font-size="12" font-weight="400" text-anchor="end" >09:41:05</text>
+<path d="M36 375H354" fill="none" stroke="#DCE5DD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="36" y="405" fill="#172820" font-size="15" font-weight="700" text-anchor="start" >Connected</text>
+<text x="36" y="427" fill="#495F53" font-size="13" font-weight="400" text-anchor="start" >realme Buds Air 5</text>
+<text x="352" y="404" fill="#495F53" font-size="12" font-weight="400" text-anchor="end" >09:41:04</text>
+</g>
+<g id="ready-in-dark-mode" inkscape:groupmode="layer" inkscape:label="Ready in dark mode" transform="translate(1368 1060)">
+<text x="0" y="-16" fill="#263B31" font-size="17" font-weight="700" text-anchor="start" >Ready in dark mode</text>
+<rect x="0" y="0" width="390" height="844" rx="26" fill="#111B18" stroke="#A5B6AB"/>
+<text x="25" y="23" fill="#E7F1EB" font-size="12" font-weight="600" text-anchor="start" >9:41</text>
+<path d="M327 21l7 -7v7z M341 16h10l-5 5z M358 14h10v8h-10z" fill="none" stroke="#E7F1EB" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="137" y="828" width="116" height="4" rx="2" fill="#E7F1EB"/>
+<text x="20" y="62" fill="#E7F1EB" font-size="24" font-weight="700" text-anchor="start" >ezphones</text>
+<text x="370" y="60" fill="#A9E9C0" font-size="14" font-weight="600" text-anchor="end" >Diagnostics</text>
+<rect x="20" y="91" width="350" height="251" rx="24" fill="#20392E"/>
+<circle cx="41" cy="117" r="4" fill="#A9E9C0"/>
+<text x="53" y="122" fill="#B5CFC0" font-size="14" font-weight="600" text-anchor="start" >Connected</text>
+<text x="351" y="122" fill="#A9E9C0" font-size="14" font-weight="600" text-anchor="end" >Disconnect</text>
+<text x="39" y="162" fill="#F2FFF7" font-size="28" font-weight="700" text-anchor="start" >realme Buds Air 5</text>
+<path d="M39 182H351" fill="none" stroke="#4E685C" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="39" y="207" fill="#B5CFC0" font-size="13" font-weight="400" text-anchor="start" >Left bud</text>
+<text x="39" y="239" fill="#F2FFF7" font-size="25" font-weight="700" text-anchor="start" class="reading">82%</text>
+<rect x="39" y="253" width="88" height="4" rx="2" fill="#547063"/>
+<rect x="39" y="253" width="72.16" height="4" rx="2" fill="#A9E9C0"/>
+<text x="145" y="207" fill="#B5CFC0" font-size="13" font-weight="400" text-anchor="start" >Right bud</text>
+<text x="145" y="239" fill="#F2FFF7" font-size="25" font-weight="700" text-anchor="start" class="reading">76%</text>
+<rect x="145" y="253" width="88" height="4" rx="2" fill="#547063"/>
+<rect x="145" y="253" width="66.88" height="4" rx="2" fill="#A9E9C0"/>
+<text x="251" y="207" fill="#B5CFC0" font-size="13" font-weight="400" text-anchor="start" >Case</text>
+<text x="251" y="239" fill="#F2FFF7" font-size="25" font-weight="700" text-anchor="start" class="reading">91%</text>
+<rect x="251" y="253" width="88" height="4" rx="2" fill="#547063"/>
+<rect x="251" y="253" width="80.08" height="4" rx="2" fill="#A9E9C0"/>
+<text x="145" y="278" fill="#A9E9C0" font-size="12" font-weight="600" text-anchor="start" >Charging</text>
+<text x="39" y="318" fill="#A9E9C0" font-size="14" font-weight="600" text-anchor="start" >Refresh battery</text>
+<path d="M331 314a8 8 0 1 1 2 -7m0 0v-5m0 5h-5" fill="none" stroke="#A9E9C0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="20" y="382" fill="#E7F1EB" font-size="20" font-weight="700" text-anchor="start" >Listening mode</text>
+<rect x="20" y="396" width="350" height="52" rx="26" fill="#1A2924" stroke="#60796B"/>
+<rect x="21" y="397" width="144" height="50" rx="25" fill="#254434"/>
+<path d="M31 422l4 4 7 -8" fill="none" stroke="#A9E9C0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="48" y="427" fill="#E7F1EB" font-size="12.5" font-weight="600" text-anchor="start" >Noise cancelling</text>
+<text x="231.5" y="427" fill="#E7F1EB" font-size="13" font-weight="500" text-anchor="middle" >Transparency</text>
+<text x="334.0" y="427" fill="#E7F1EB" font-size="13" font-weight="500" text-anchor="middle" >Off</text>
+<path d="M298 407L298 437" fill="none" stroke="#60796B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="20" y="514" fill="#E7F1EB" font-size="20" font-weight="700" text-anchor="start" >Sound controls</text>
+<rect x="20" y="531" width="350" height="162" rx="18" fill="#1A2924"/>
+<text x="36" y="564" fill="#E7F1EB" font-size="16" font-weight="500" text-anchor="start" >Game mode</text>
+<rect x="306" y="544" width="48" height="28" rx="14" fill="#A9E9C0"/>
+<circle cx="340" cy="558" r="9" fill="#102D21"/>
+<text x="36" y="618" fill="#E7F1EB" font-size="16" font-weight="500" text-anchor="start" >Wind noise control</text>
+<path d="M36 585H353" fill="none" stroke="#354A40" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="306" y="598" width="48" height="28" rx="14" fill="#254434" stroke="#60796B"/>
+<circle cx="320" cy="612" r="7" fill="#ADC4B7"/>
+<text x="36" y="672" fill="#E7F1EB" font-size="16" font-weight="500" text-anchor="start" >Dynamic bass</text>
+<path d="M36 639H353" fill="none" stroke="#354A40" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="306" y="652" width="48" height="28" rx="14" fill="#A9E9C0"/>
+<circle cx="340" cy="666" r="9" fill="#102D21"/>
+<rect x="20" y="714" width="350" height="66" rx="18" fill="#1A2924"/>
+<path d="M36 740h4l6 -5v18l-6 -5h-4z M51 739q5 5 0 10 M55 736q8 8 0 16" fill="none" stroke="#A9E9C0" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="69" y="753" fill="#E7F1EB" font-size="16" font-weight="600" text-anchor="start" >Find earbuds</text>
+<path d="M342 742l5 5 -5 5" fill="none" stroke="#A9E9C0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

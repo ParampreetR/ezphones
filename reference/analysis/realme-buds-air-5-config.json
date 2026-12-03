@@ -1,0 +1,315 @@
+{
+    "androidConfig": {
+        "delaySppConnect": "0",
+        "modelId": "062012",
+        "sdkVendor": "VENDOR_TL",
+        "sppUUIDType": "TYPE_DEFAULT",
+        "supportMyDevice": "1"
+    },
+    "canUploadLog": -1,
+    "headsetOtaConfig": {
+        "forceUpdateAfterOtaFail": 0,
+        "otaState": 1,
+        "supportBreakpointResume": 1
+    },
+    "productAttr": {
+        "deviceType": "TYPE_TWS",
+        "noiseControlProtocol": "PROTOCOL_STANDARD",
+        "pullSwitchProtocol": "PROTOCOL_STANDARD",
+        "singleHeadsetBasic": "BATTERY"
+    },
+    "viewItems": [
+        {
+            "itemType": "GROUP_DEVICE_3D"
+        },
+        {
+            "itemType": "GROUP_HEADER_BATTERY"
+        },
+        {
+            "itemType": "GROUP_NOISE_CONTROL",
+            "subItems": [
+                {
+                    "itemType": "GROUP_NOISE_CONTROL_MODE",
+                    "subItems": [
+                        {
+                            "itemType": "ITEM_NOISE_REDUCTION"
+                        },
+                        {
+                            "itemType": "ITEM_NOISE_CLOSE"
+                        },
+                        {
+                            "itemType": "ITEM_NOISE_TRANSPARENT"
+                        }
+                    ]
+                },
+                {
+                    "itemType": "GROUP_NOISE_CONTROL_MODE_LIST",
+                    "subItems": [
+                        {
+                            "itemType": "ITEM_SMART_REDUCTION"
+                        },
+                        {
+                            "itemType": "ITEM_DEEP_REDUCTION"
+                        },
+                        {
+                            "itemType": "ITEM_MEDIUM_REDUCTION"
+                        },
+                        {
+                            "itemType": "ITEM_LIGHT_REDUCTION"
+                        }
+                    ]
+                },
+                {
+                    "itemType": "ITEM_NOISE_CONTROL_STRENGTHEN_VOICE"
+                },
+				{
+                    "itemType": "ITEM_NOISE_CONTROL_WIND_NOISE"
+                }
+            ]
+        },
+        {
+            "itemType": "GROUP_SOUND_EFFECT",
+            "subItems": [
+                {
+                    "itemType": "ITEM_SOUND_EFFECT_CONFIG"
+                },
+                {
+                    "itemType": "ITEM_DYNAMIC_LOW_SOUND"
+                },
+                {
+                    "itemType": "ITEM_SOUND_ENHANCE",
+					"supportRegions":["3"]
+                },
+                {
+                    "itemType": "ITEM_DOLBY_ATMOS"
+                }
+            ]
+        },
+        {
+            "itemType": "GROUP_OTHER",
+            "subItems": [
+				{
+                    "itemType": "ITEM_GAME_MODE"
+                },
+				{
+                    "itemType": "ITEM_COMPACTNESS_DETECT"
+                },
+				{
+                    "itemType": "ITEM_KEY_SETTING"
+                },
+				{
+                    "itemType": "ITEM_MORE" ,
+					"subItems": [
+						{
+							"itemType": "ITEM_SMART_PLAY_PAUSE"
+						},
+						
+						{
+							"itemType": "ITEM_AUTO_ANSWER"
+						},
+						{
+							"itemType": "ITEM_TAKE_PHOTO"
+						},
+						{
+							"itemType": "ITEM_SEARCH_HEADSET"
+						},
+						{
+							"itemType": "ITEM_FIND_PHONE"
+						},
+						{
+							"itemType": "ITEM_PERSONALIZED_THEME"
+						},
+						{
+							"itemType": "GROUP_USE_TIME"
+						}
+					]
+                }
+            ]
+        },
+		{
+            "itemType": "GROUP_KEY_LEFT",
+            "subItems": [
+                {
+                    "itemType": "ITEM_ACTION_DOUBLE_CLICK",
+                    "keyAction": {
+                        "actionType": "ITEM_ACTION_DOUBLE_CLICK",
+                        "optionValues": [
+                            "VALUE_PLAY_PAUSE",
+                            "VALUE_NEXT_SONG",
+                            "VALUE_AUDIO_ASSISTANT",
+                            "VALUE_OFF"
+                        ]
+                    }
+                },
+                {
+                    "itemType": "ITEM_ACTION_TRI_CLICK",
+                    "keyAction": {
+                        "actionType": "ITEM_ACTION_TRI_CLICK",
+                        "optionValues": [
+                            "VALUE_PRE_SONG",
+                            "VALUE_NEXT_SONG",
+                            "VALUE_VOLUME_INCREASE",
+                            "VALUE_VOLUME_REDUCE",
+							"VALUE_CHANGE_DEVICE",
+                            "VALUE_AUDIO_ASSISTANT",
+                            "VALUE_GAME_MODEL",
+                            "VALUE_OFF"
+                        ]
+                    }
+                },
+                {
+                    "itemType": "ITEM_ACTION_LONG_CLICK_1S",
+                    "keyAction": {
+                        "actionType": "ITEM_ACTION_LONG_CLICK_1S",
+                        "optionValues": [
+                            "VALUE_NOISE_REDUCTION",
+                            "VALUE_AUDIO_ASSISTANT",
+                            "VALUE_GAME_MODEL",
+                            "VALUE_OFF"
+                        ],
+						"optionNoiseValues":[
+							"ITEM_NOISE_REDUCTION",
+							"ITEM_NOISE_CLOSE",
+							"ITEM_NOISE_TRANSPARENT"
+						]
+                    }
+                }
+            ]
+        },
+        {
+            "itemType": "GROUP_KEY_RIGHT",
+            "subItems": [
+                {
+                    "itemType": "ITEM_ACTION_DOUBLE_CLICK",
+                    "keyAction": {
+                        "actionType": "ITEM_ACTION_DOUBLE_CLICK",
+                        "optionValues": [
+                            "VALUE_PLAY_PAUSE",
+                            "VALUE_NEXT_SONG",
+                            "VALUE_AUDIO_ASSISTANT",
+                            "VALUE_OFF"
+                        ]
+                    }
+                },
+                {
+                    "itemType": "ITEM_ACTION_TRI_CLICK",
+                    "keyAction": {
+                        "actionType": "ITEM_ACTION_TRI_CLICK",
+                        "optionValues": [
+                            "VALUE_PRE_SONG",
+                            "VALUE_NEXT_SONG",
+                            "VALUE_VOLUME_INCREASE",
+                            "VALUE_VOLUME_REDUCE",
+							"VALUE_CHANGE_DEVICE",
+                            "VALUE_AUDIO_ASSISTANT",
+                            "VALUE_GAME_MODEL",
+                            "VALUE_OFF"
+                        ]
+                    }
+                },
+                {
+                    "itemType": "ITEM_ACTION_LONG_CLICK_1S",
+                    "keyAction": {
+                        "actionType": "ITEM_ACTION_LONG_CLICK_1S",
+                        "optionValues": [
+                            "VALUE_NOISE_REDUCTION",
+                            "VALUE_AUDIO_ASSISTANT",
+                            "VALUE_GAME_MODEL",
+                            "VALUE_OFF"
+                        ],
+						"optionNoiseValues":[
+							"ITEM_NOISE_REDUCTION",
+							"ITEM_NOISE_CLOSE",
+							"ITEM_NOISE_TRANSPARENT"
+						]
+                    }
+                }
+            ]
+        }
+        
+    ],
+	"headsetDetectConfig": {
+        "items": [
+            {
+                "minSupportVersion": "0.0.0.0",
+                "minUnSupportVersion": "9.9.9.9",
+                "type": "tws_pair"
+            },
+            {
+                "minSupportVersion": "0.0.0.0",
+                "minUnSupportVersion": "9.9.9.9",
+                "type": "touch"
+            },
+            {
+                "minSupportVersion": "0.0.0.0",
+                "minUnSupportVersion": "9.9.9.9",
+                "type": "horn"
+            },
+            {
+                "minSupportVersion": "0.0.0.0",
+                "minUnSupportVersion": "9.9.9.9",
+                "type": "microphone"
+            },
+            {
+                "minSupportVersion": "0.0.0.0",
+                "minUnSupportVersion": "9.9.9.9",
+                "type": "noisereduction"
+            },
+            {
+                "minSupportVersion": "0.0.0.0",
+                "minUnSupportVersion": "9.9.9.9",
+                "type": "in_out_of_ears"
+            },
+            {
+                "minSupportVersion": "0.0.0.0",
+                "minUnSupportVersion": "9.9.9.9",
+                "type": "box_communication"
+            },
+            {
+                "minSupportVersion": "0.0.0.0",
+                "minUnSupportVersion": "9.9.9.9",
+                "type": "antenna"
+            }
+        ],
+        "minSupportVersion": "0.0.0.0",
+        "minUnSupportVersion": "9.9.9.9"
+    },
+	"statusDisplayConfig": {
+        "minSupportVersion": "0.0.0.0",
+        "minUnSupportVersion": "9.9.9.9",
+        "supportStatus": [
+            {
+                "feature": 1,
+                "minSupportVersion": "0.0.0.0",
+                "minUnSupportVersion": "9.9.9.9"
+            },
+            {
+                "feature": 2
+            },
+            {
+                "feature": 3
+            },
+            {
+                "feature": 4
+            },
+            {
+                "feature": 5
+            },
+            {
+                "feature": 6
+            },
+            {
+                "feature": 7
+            },
+            {
+                "feature": 8
+            },
+            {
+                "feature": 9
+            },
+            {
+                "feature": 10
+            }
+        ]
+    }
+}
