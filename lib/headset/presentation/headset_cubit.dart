@@ -16,6 +16,7 @@ class HeadsetCubit extends Cubit<HeadsetState> {
       emit(
         HeadsetState.fromSnapshot(snapshot, showRawFrames: state.showRawFrames),
       );
+      
     });
   }
 

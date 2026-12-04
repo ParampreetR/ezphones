@@ -4,6 +4,9 @@ import 'dart:typed_data';
 import 'package:ezphones/headset/data/headset_transport.dart';
 
 class FakeHeadsetTransport implements HeadsetTransport {
+  @override
+  Future<void> dispose() => disconnect();
+
   static const device = (id: 'fake', name: 'realme Buds Air 5');
   final writes = <Uint8List>[];
   StreamController<Uint8List>? _incoming;

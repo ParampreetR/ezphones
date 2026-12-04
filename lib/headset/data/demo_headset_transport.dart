@@ -7,6 +7,9 @@ import 'headset_transport.dart';
 
 /// An in-memory Air 5 that answers the same requests as a real device.
 class DemoHeadsetTransport implements HeadsetTransport {
+  @override
+  Future<void> dispose() => disconnect();
+
   static const device = (id: 'demo', name: 'realme Buds Air 5');
   StreamController<Uint8List>? _incoming;
   final _decoder = FrameDecoder();

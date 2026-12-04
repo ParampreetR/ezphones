@@ -263,12 +263,10 @@ Prove the riskiest dependency with a read-only spike. A dashboard with switches 
 
 ### Running the probe after the dashboard lands
 
-The dashboard uses a simulated headset. To test the real Android probe, run
+To isolate a single battery exchange from the live dashboard, run
 `flutter run -d PHONE_ID -t lib/battery_probe_main.dart`. The same entry point
 can run in desktop Chrome with `flutter run -d chrome -t lib/battery_probe_main.dart`.
 
-### Probe channel
-
-The temporary `ezphones/probe` MethodChannel exposes `open`, `write`, `read`, and `close`. It also handles `openBluetoothSettings` for the device picker. Only `write` takes an argument (a Dart `Uint8List`, received as a Kotlin `ByteArray`). Only `read` returns bytes. The other methods return null on success. Platform errors carry a code and user-facing message with null details. `permission` covers Nearby devices access, `probe` covers connection preconditions, `invalid_bytes` covers a malformed write argument, and `open`, `connect`, `write`, and `read` identify native failure stages.
+The earlier snippets show the original temporary channel. The current Android probe uses the same platform bridge as the dashboard. Its active channel contract is in [Task 06](04-device-verification.md).
 
 **Done when** a physical Android phone receives a valid battery reply twice on separate connections. If hardware is unavailable, leave this task open and continue Task 03.

@@ -11,7 +11,9 @@ import 'headset_cubit.dart';
 import 'headset_state.dart';
 
 class HeadsetPage extends StatelessWidget {
-  const HeadsetPage({super.key});
+  const HeadsetPage({super.key, this.isDemo = true});
+
+  final bool isDemo;
 
   @override
   Widget build(BuildContext context) {
@@ -62,7 +64,7 @@ class HeadsetPage extends StatelessWidget {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.stretch,
                         children: [
-                          _DevicePanel(headset: headset),
+                          _DevicePanel(headset: headset, isDemo: isDemo),
                           if (headset.error != null) ...[
                             const SizedBox(height: 8),
                             Semantics(
@@ -125,8 +127,9 @@ class _SectionTitle extends StatelessWidget {
 }
 
 class _DevicePanel extends StatelessWidget {
-  const _DevicePanel({required this.headset});
+  const _DevicePanel({required this.headset, required this.isDemo});
   final HeadsetSnapshot headset;
+  final bool isDemo;
 
   @override
   Widget build(BuildContext context) {
@@ -167,11 +170,13 @@ class _DevicePanel extends StatelessWidget {
                 headset.deviceName ?? 'realme Buds Air 5',
                 style: textTheme.headlineSmall?.copyWith(color: foreground),
               ),
-              const SizedBox(height: 4),
-              const Text(
-                'Simulated headset',
-                style: TextStyle(color: Color(0xffb5cfc0)),
-              ),
+              if (isDemo) ...[
+                const SizedBox(height: 4),
+                const Text(
+                  'Simulated headset',
+                  style: TextStyle(color: Color(0xffb5cfc0)),
+                ),
+              ],
               const SizedBox(height: 20),
               LayoutBuilder(
                 builder: (context, constraints) {
@@ -214,7 +219,7 @@ class _DevicePanel extends StatelessWidget {
                     onPressed: disconnected
                         ? () => Navigator.of(context).push(
                             MaterialPageRoute<void>(
-                              builder: (_) => const DevicePickerPage(),
+                              builder: (_) => DevicePickerPage(isDemo: isDemo),
                             ),
                           )
                         : cubit.disconnect,

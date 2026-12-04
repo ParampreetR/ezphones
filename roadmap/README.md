@@ -14,7 +14,7 @@ Start at the first unchecked task. Each lesson includes the files to edit, the s
 
 A **codec** converts data to and from bytes. A **transport** moves the bytes between the app and the earbuds. A **session** manages one connection and turns messages into screen state. A **fake transport** gives the app scripted replies so you can work on the UI without Bluetooth.
 
-If hardware is unavailable after Task 01, continue Tasks 03–05 with the fake transport and leave Tasks 02 and 06 open. Pick up Task 02 before connecting the real transport to the full UI.
+If hardware is unavailable, leave Tasks 02 and 06 open until the physical checks pass. Use the standalone Task 02 probe before testing live controls in the full dashboard.
 
 
 ## Milestones a senior developer would look for

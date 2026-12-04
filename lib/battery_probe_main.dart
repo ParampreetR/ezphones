@@ -13,7 +13,7 @@ void main() {
   final transport = kIsWeb
       ? createWebBatteryProbeTransport()
       : defaultTargetPlatform == TargetPlatform.android
-      ? const AndroidBatteryProbeTransport()
+      ? AndroidBatteryProbeTransport()
       : null;
   runApp(MaterialApp(home: BatteryProbePage(transport: transport)));
 }

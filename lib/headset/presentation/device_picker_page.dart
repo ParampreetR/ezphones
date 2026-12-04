@@ -9,7 +9,9 @@ import '../data/headset_transport.dart';
 import 'headset_cubit.dart';
 
 class DevicePickerPage extends StatefulWidget {
-  const DevicePickerPage({super.key});
+  const DevicePickerPage({super.key, this.isDemo = true});
+
+  final bool isDemo;
 
   @override
   State<DevicePickerPage> createState() => _DevicePickerPageState();
@@ -28,14 +30,13 @@ class _DevicePickerPageState extends State<DevicePickerPage> {
     setState(() => _devices = context.read<HeadsetCubit>().listPaired());
   }
 
-  Future<void> _openBluetoothSettings() async {
+  Future<void> _openSettings(String method) async {
     try {
-      await const MethodChannel('ezphones/probe')
-          .invokeMethod<void>('openBluetoothSettings');
+      await const MethodChannel('ezphones/headset').invokeMethod<void>(method);
     } catch (_) {
       if (!mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Open Bluetooth in Android Settings.')),
+        const SnackBar(content: Text('Could not open Android Settings.')),
       );
     }
   }
@@ -51,20 +52,33 @@ class _DevicePickerPageState extends State<DevicePickerPage> {
             return const Center(child: CircularProgressIndicator());
           }
           final error = snapshot.error;
-          final issue = error is HeadsetTransportException ? error.issue : null;
+          final failure = error is HeadsetTransportException ? error : null;
+          final issue = failure?.issue;
           final devices = snapshot.data ?? const <PairedDevice>[];
-          final message = switch (issue) {
-            DeviceIssue.permissionDenied => 'Bluetooth permission denied.',
-            DeviceIssue.bluetoothOff => 'Bluetooth is off.',
-            DeviceIssue.connectionFailed => 'Could not load Bluetooth devices.',
-            null =>
-              error == null
-                  ? 'No paired devices found.'
-                  : 'Could not load Bluetooth devices.',
-          };
+          final message =
+              failure?.message ??
+              switch (issue) {
+                DeviceIssue.permissionDenied => 'Bluetooth permission denied.',
+                DeviceIssue.bluetoothOff => 'Bluetooth is off.',
+                DeviceIssue.connectionFailed =>
+                  'Could not load Bluetooth devices.',
+                null =>
+                  error == null
+                      ? 'No paired devices found.'
+                      : 'Could not load Bluetooth devices.',
+              };
           return ListView(
             padding: const EdgeInsets.all(20),
             children: [
+              if (devices.isNotEmpty && !widget.isDemo)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 12),
+                  child: Text(
+                    kIsWeb
+                        ? 'Pair your earbuds in your device settings, then select them in Chrome’s serial chooser.'
+                        : 'Choose your paired realme Buds Air 5.',
+                  ),
+                ),
               if (devices.isEmpty) ...[
                 Text(message),
                 Align(
@@ -88,8 +102,16 @@ class _DevicePickerPageState extends State<DevicePickerPage> {
                 Align(
                   alignment: AlignmentDirectional.centerStart,
                   child: TextButton(
-                    onPressed: _openBluetoothSettings,
-                    child: const Text('Bluetooth settings'),
+                    onPressed: () => _openSettings(
+                      issue == DeviceIssue.permissionDenied
+                          ? 'openAppSettings'
+                          : 'openBluetoothSettings',
+                    ),
+                    child: Text(
+                      issue == DeviceIssue.permissionDenied
+                          ? 'App settings'
+                          : 'Bluetooth settings',
+                    ),
                   ),
                 ),
             ],

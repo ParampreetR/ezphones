@@ -1,6 +1,8 @@
 # ezphones
 
-A Flutter project for controlling the realme Buds Air 5. The dashboard currently uses a simulated headset. A separate battery probe supports Android Bluetooth Classic RFCOMM and desktop Chrome Web Serial.
+A Flutter project for controlling the realme Buds Air 5. The dashboard uses Android Bluetooth Classic RFCOMM or desktop Chrome Web Serial. Physical-device verification is tracked in the roadmap.
+
+To connect in Chrome, pair the earbuds in your computer’s Bluetooth settings, run `flutter run -d chrome`, then choose the Air 5 in the serial port picker. For a simulated headset, add `--dart-define=EZPHONES_DEMO=true`.
 
 | I want to… | Open |
 | --- | --- |

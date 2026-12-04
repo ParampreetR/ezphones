@@ -1,6 +1,6 @@
 # How ezphones works
 
-Start with [main.dart](lib/main.dart), then trace one tap through the dashboard. The default app runs a simulated Air 5. The separate battery probe can attempt a real battery read over Android Bluetooth or desktop Chrome Web Serial. The full dashboard uses simulator replies today.
+Start with [main.dart](lib/main.dart), then trace one tap through the dashboard. The dashboard selects a live transport on Android and Chrome. Run with `--dart-define=EZPHONES_DEMO=true` to learn with simulated replies.
 
 ## 1. The layers and their jobs
 
@@ -38,7 +38,7 @@ In [main.dart](lib/main.dart), the provider’s `create: (_) => ...` callback co
 
 ## 3. Follow the Transparency button
 
-1. Run `flutter run -d chrome --no-pub`. Select **Connect**, then **realme Buds Air 5**. The session subscribes to incoming bytes before requesting battery, listening mode, features, and notification capabilities.
+1. Run `flutter run -d chrome --no-pub --dart-define=EZPHONES_DEMO=true`. Select **Connect**, then **realme Buds Air 5**. The session subscribes to incoming bytes before requesting battery, listening mode, features, and notification capabilities.
 2. Tap **Transparency**. The widget calls `context.read<HeadsetCubit>().setMode(ListeningMode.transparency)`. Cubit forwards that call to the session.
 3. The session records Transparency as **pending**, queues the write, and keeps Noise cancelling as the confirmed mode. The screen displays **Applying Transparency…**.
 4. The simulator accepts the write. The session schedules a follow-up read, and the simulator replies with its current mode. A matching notification can also confirm a change.
@@ -76,7 +76,7 @@ The profile knows which command means “read battery” or “set mode.” The 
 
 The session spaces outgoing writes, gives them transfer IDs, and tracks read and confirmation deadlines. Each connection owns its own buffers and timers. On disconnect, the session invalidates that connection before cleaning it up, so late replies from it cannot change the next connection’s state.
 
-The [battery probe](lib/battery_probe_main.dart) shows where platform code enters. Android’s `MethodChannel` passes calls from Dart to a [Kotlin bridge](android/app/src/main/kotlin/com/example/ezphones/MainActivity.kt), which owns the Bluetooth socket. The browser uses [Dart JavaScript interop](lib/headset/data/web_battery_probe_transport.dart) and a [Web Serial bridge](web/battery_serial.js). Both reuse the same [Dart battery exchange](lib/headset/data/battery_probe.dart). Native desktop adapters and real-device dashboard verification remain future work.
+Android’s `MethodChannel` sends calls to the [Kotlin bridge](android/app/src/main/kotlin/com/example/ezphones/AndroidHeadsetBridge.kt), which owns the Bluetooth socket. An `EventChannel` sends bytes and connection events back to Dart. The browser uses [Dart JavaScript interop](lib/headset/data/web_battery_probe_transport.dart) and a [Web Serial bridge](web/battery_serial.js). The [standalone battery probe](lib/battery_probe_main.dart) reuses these connections for a single read. Native desktop adapters and physical-device verification remain future work.
 
 ## 6. Preferences, diagnostics, and tests
 

@@ -52,7 +52,7 @@ class HeadsetSession {
   Future<List<PairedDevice>> listPaired() => _transport.listPaired();
 
   Future<void> connect(PairedDevice device) async {
-    await _closing;
+    if (_closing case final closing?) await closing;
     if (_disposed || _connection != null) return;
 
     final connection = _Connection(
@@ -79,12 +79,15 @@ class HeadsetSession {
       await _sync(connection);
     } catch (error) {
       if (!_isCurrent(connection)) return;
-      final issue = error is HeadsetTransportException ? error.issue : null;
-      await _disconnectWithError(switch (issue) {
-        DeviceIssue.permissionDenied => 'Bluetooth permission denied.',
-        DeviceIssue.bluetoothOff => 'Bluetooth is off.',
-        _ => 'Could not connect to the earbuds.',
-      });
+      final failure = error is HeadsetTransportException ? error : null;
+      await _disconnectWithError(
+        failure?.message ??
+            switch (failure?.issue) {
+              DeviceIssue.permissionDenied => 'Bluetooth permission denied.',
+              DeviceIssue.bluetoothOff => 'Bluetooth is off.',
+              _ => 'Could not connect to the earbuds.',
+            },
+      );
     }
   }
 
@@ -454,8 +457,12 @@ class HeadsetSession {
   Future<void> dispose() async {
     if (_disposed) return;
     _disposed = true;
-    await disconnect();
-    await _snapshots.close();
+    try {
+      await disconnect();
+      await _transport.dispose();
+    } finally {
+      await _snapshots.close();
+    }
   }
 }
 

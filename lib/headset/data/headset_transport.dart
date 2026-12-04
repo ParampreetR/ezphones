@@ -9,11 +9,13 @@ abstract interface class HeadsetTransport {
 
   /// Closes the active link and releases any pending connection or I/O.
   Future<void> disconnect();
+  Future<void> dispose();
 }
 
 enum DeviceIssue { permissionDenied, bluetoothOff, connectionFailed }
 
 class HeadsetTransportException implements Exception {
-  const HeadsetTransportException(this.issue);
+  const HeadsetTransportException(this.issue, [this.message]);
   final DeviceIssue issue;
+  final String? message;
 }

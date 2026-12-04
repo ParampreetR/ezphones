@@ -1,19 +1,29 @@
-import 'package:ezphones/headset/data/android_battery_probe_transport.dart';
 import 'package:ezphones/battery_probe_main.dart';
+import 'package:ezphones/headset/data/android_battery_probe_transport.dart';
+import 'package:ezphones/headset/data/battery_probe.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 
+const _commands = MethodChannel('ezphones/headset');
+const _events = MethodChannel('ezphones/headset_events');
+
 void main() {
-  testWidgets('battery probe closes each connection and can read again', (
-    tester,
-  ) async {
-    const channel = MethodChannel('ezphones/probe');
+  TestWidgetsFlutterBinding.ensureInitialized();
+  test('battery probe closes each connection and can read again', () async {
     final messenger =
         TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
     addTearDown(() {
-      messenger.setMockMethodCallHandler(channel, null);
+      messenger.setMockMethodCallHandler(_commands, null);
+      messenger.setMockMethodCallHandler(_events, null);
     });
+
+    Future<void> event(Map<String, Object?> payload) =>
+        messenger.handlePlatformMessage(
+          _events.name,
+          const StandardMethodCodec().encodeSuccessEnvelope(payload),
+          (_) {},
+        );
 
     final calls = <String>[];
     final reply = Uint8List.fromList([
@@ -33,36 +43,64 @@ void main() {
       2,
       0xcc,
     ]);
-    var reads = 0;
-    messenger.setMockMethodCallHandler(channel, (call) async {
+    int? previousSession;
+    messenger.setMockMethodCallHandler(_events, (call) async {
+      calls.add(call.method);
+      if (call.method == 'listen') await event({'type': 'ready'});
+      return null;
+    });
+    messenger.setMockMethodCallHandler(_commands, (call) async {
       calls.add(call.method);
       switch (call.method) {
-        case 'open':
-          reads = 0;
+        case 'listPaired':
+          return [
+            {'id': 'test-air5', 'name': 'realme Buds Air 5'},
+          ];
+        case 'connect':
+          final id = call.arguments['sessionId'] as int;
+          expect(call.arguments['deviceId'], 'test-air5');
+          expect(id, isNot(previousSession));
+          if (previousSession != null) {
+            await event({'type': 'closed', 'sessionId': previousSession});
+          }
+          previousSession = id;
+          // A partial reply can arrive before connect() returns to Dart.
+          await event({
+            'type': 'bytes',
+            'sessionId': id,
+            'bytes': reply.sublist(0, 3),
+          });
         case 'write':
-          expect(call.arguments, [0xaa, 7, 0, 0, 6, 1, 0, 0, 0]);
-        case 'read':
-          return reads++ == 0 ? reply.sublist(0, 3) : reply.sublist(3);
+          expect(call.arguments['bytes'], [0xaa, 7, 0, 0, 6, 1, 0, 0, 0]);
+          expect(call.arguments['sessionId'], previousSession);
+          await event({
+            'type': 'bytes',
+            'sessionId': previousSession,
+            'bytes': reply.sublist(3),
+          });
+        case 'disconnect':
+          expect(call.arguments['sessionId'], previousSession);
       }
       return null;
     });
 
-    await tester.pumpWidget(
-      const MaterialApp(
-        home: BatteryProbePage(transport: AndroidBatteryProbeTransport()),
-      ),
-    );
+    final probe = AndroidBatteryProbeTransport();
     for (var attempt = 0; attempt < 2; attempt++) {
-      await tester.tap(find.text('Read battery'));
-      await tester.pumpAndSettle();
-      expect(
-        find.text('Left: 82%\nRight: 76% (charging)\nCase: Unavailable'),
-        findsOneWidget,
-      );
+      expect(await readBatteryOnce(probe), {
+        1: (percent: 82, charging: false),
+        2: (percent: 76, charging: true),
+      });
     }
-    const exchange = ['open', 'write', 'read', 'read', 'close'];
+    const exchange = [
+      'listPaired',
+      'listen',
+      'connect',
+      'write',
+      'disconnect',
+      'cancel',
+    ];
     expect(calls, [...exchange, ...exchange]);
-  }, variant: const TargetPlatformVariant({TargetPlatform.windows}));
+  });
 
   testWidgets('probe explains when no transport is available', (tester) async {
     await tester.pumpWidget(

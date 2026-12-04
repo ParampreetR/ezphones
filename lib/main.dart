@@ -1,24 +1,40 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
 
+import 'headset/data/android_headset_transport.dart';
 import 'headset/data/demo_headset_transport.dart';
 import 'headset/data/diagnostics_preferences.dart';
 import 'headset/data/headset_session.dart';
+import 'headset/data/headset_transport.dart';
+import 'headset/data/web_battery_probe_transport_stub.dart'
+    if (dart.library.js_interop) 'headset/data/web_battery_probe_transport.dart';
+import 'headset/data/web_headset_transport.dart';
 import 'headset/presentation/headset_cubit.dart';
 import 'headset/presentation/headset_page.dart';
 
 void main() {
+  const forceDemo = bool.fromEnvironment('EZPHONES_DEMO');
+  final HeadsetTransport transport = switch ((
+    forceDemo,
+    kIsWeb,
+    defaultTargetPlatform,
+  )) {
+    (false, true, _) => WebHeadsetTransport(createWebBatteryProbeTransport()),
+    (false, false, TargetPlatform.android) => AndroidHeadsetTransport(),
+    _ => DemoHeadsetTransport(),
+  };
   runApp(
     BlocProvider(
       create: (_) => HeadsetCubit(
-        HeadsetSession(DemoHeadsetTransport()),
+        HeadsetSession(transport),
         preferences: SharedDiagnosticsPreferences(),
       )..loadPreferences(),
       child: MaterialApp(
         title: 'ezphones',
         theme: _theme(Brightness.light),
         darkTheme: _theme(Brightness.dark),
-        home: const HeadsetPage(),
+        home: HeadsetPage(isDemo: transport is DemoHeadsetTransport),
       ),
     ),
   );

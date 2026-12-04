@@ -14,6 +14,7 @@ Use this channel contract. Method arguments and results use Flutter’s default 
 | MethodChannel | `connect` with `{deviceId, sessionId}` | Look up the selected bonded device by ID. Open the secure RFCOMM socket from Task 02. Return once it opens. |
 | MethodChannel | `write` with `{sessionId, bytes}` | Write raw bytes on the output worker. Complete on success or an I/O error. |
 | MethodChannel | `disconnect` with `{sessionId}` | Close the current socket if it belongs to this ID. Calling it twice should succeed. |
+| MethodChannel | `openBluetoothSettings`, `openAppSettings` | Open the appropriate Android settings page for pairing or permission recovery. |
 | EventChannel `ezphones/headset_events` | `ready` | Emitted from Kotlin’s `onListen` so Dart knows the native listener is installed. |
 | EventChannel | `{type: bytes, sessionId, bytes}`, `{type: closed, sessionId}`, or `{type: error, sessionId, message}` | Forward a copy of the current read, closure, or error. Ignore older session IDs in Dart. |
 
@@ -53,7 +54,7 @@ final HeadsetTransport transport = demo
     : AndroidHeadsetTransport();
 ```
 
-Use `flutter run -d chrome --dart-define=EZPHONES_DEMO=true` for a Chrome preview. On Android, leave the flag off to exercise the real transport.
+Use `flutter run -d chrome --dart-define=EZPHONES_DEMO=true` for a simulated preview. On Android, leave the flag off to exercise the real transport. Desktop Chrome can also use the live dashboard without the flag. Pair the Air 5 in the computer’s Bluetooth settings and select its Bluetooth serial port when Chrome prompts.
 
 ## 2. Run the physical-device checklist
 
@@ -93,5 +94,11 @@ In your work notes record Flutter/Dart versions, Android version, phone model, e
 ## How a senior Flutter developer approaches this
 
 Run the same UI against the fake and the Android transport. A developer might see one successful connection and call the feature done. Check denying permission, closing the socket during a read, and reconnecting while an old reply is still queued. Keep unit tests for packet correctness and hardware observations for evidence about the actual firmware. A green unit test suite and an installable APK are separate milestones from confirmed hardware support.
+
+## Verification record · 2026-12-04
+
+Flutter 3.50.1 and Dart 3.14.0 on Windows. After installing Temurin JDK 17 and the Android SDK, Flutter Doctor passed the Android toolchain check. `flutter build apk --debug --no-pub` produced `build/app/outputs/flutter-apk/app-debug.apk`, and `apksigner verify` passed. No physical Android phone was available. Phone model, Android version, earbuds firmware, both probe reads, APK installation, and all physical checklist rows are unverified.
+
+Static analysis was clean, all 34 Flutter tests passed, and the production web build succeeded. A headless Chrome check used a mocked Web Serial port to verify that the built dashboard opened the chooser from a click, displayed reported battery and settings, and confirmed a Dynamic bass change after reading it back.
 
 **Done when** the APK installs, its battery path works, and every capability presented as supported has been verified on the physical phone.
